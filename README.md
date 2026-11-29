@@ -17,6 +17,7 @@
 | [0875-koko-eating-bananas](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1552-magnetic-force-between-two-balls](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1552-magnetic-force-between-two-balls) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Interactive
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [1046-last-stone-weight](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1046-last-stone-weight) |
 | [1552-magnetic-force-between-two-balls](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Two Pointers
 |  |
 | ------- |
@@ -87,6 +89,7 @@
 | [0567-permutation-in-string](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0876-middle-of-the-linked-list) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## String
 |  |
 | ------- |
@@ -133,6 +136,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [1552-magnetic-force-between-two-balls](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1552-magnetic-force-between-two-balls) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
 | ------- |
