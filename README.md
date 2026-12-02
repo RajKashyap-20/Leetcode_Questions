@@ -218,6 +218,7 @@
 | [1587-bank-account-summary-ii](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1587-bank-account-summary-ii) |
 | [1661-average-time-of-process-per-machine](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1661-average-time-of-process-per-machine) |
 | [1729-find-followers-count](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1729-find-followers-count) |
+| [1795-rearrange-products-table](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1795-rearrange-products-table) |
 | [1890-the-latest-login-in-2020](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1890-the-latest-login-in-2020) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Prefix Sum
