@@ -101,6 +101,7 @@
 | [0020-valid-parentheses](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0179-largest-number) |
@@ -254,6 +255,7 @@
 | [0002-add-two-numbers](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0048-rotate-image) |
+| [0067-add-binary](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0189-rotate-array) |
@@ -382,6 +384,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0191-number-of-1-bits) |
@@ -469,4 +472,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0239-sliding-window-maximum) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/RajKashyap-20/Leetcode_Questions/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
