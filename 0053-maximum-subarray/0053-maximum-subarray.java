@@ -1,14 +1,14 @@
 class Solution {
     public int maxSubArray(int[] nums) {
-        int max= nums[0];
-        int curr=0;
-        for(int i:nums){
-            if(curr<0){
-                curr=0;
-            }
-            curr+=i;
-            max= Math.max(max,curr);
+     int max=nums[0];
+     int current=0;
+     for(int i=0; i<nums.length;i++){
+        if(current< 0){
+            current=0;
         }
-        return max;
-    }
+        current+=nums[i];
+        max=Math.max(max,current);
+     }
+     return max;
+}
 }
